@@ -1,1 +1,1 @@
-This is our design
+  For our design we decided to take a unique approach for making our objects interact. Since we couldn't figure out how to detect different colors and get inputs from the VGA after about a week of researching and trying we thought we'd use our background in OOP. So, we set up a layer underneath the VGA that held what pixels were impassable in a 2D array that could be called at anytime. This 2D array led to longer compile times but was definitely less buggy than the other groups we talked to (Ross's group and Ricky's group).   
