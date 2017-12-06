@@ -1,1 +1,1 @@
-poop
+In summary, we were able to get our three mazes to compile. The method we used seemed foolproof from a software standpoint - we declared a 2-D array to test for barriers at every point inside each maze. However, VHDL is a hardware-based programming language, and this showed when the number of components we used for the 
