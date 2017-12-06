@@ -1,1 +1,1 @@
-This is our contributions
+One aspect of the project that I contributed to is that I drew all three of the maps.  This included the hPos boundaries and yPos boundaries for the barriers to appear between on the VGA.  After we decided that we were going to separate the project mazes and put them on 3 different files, I had to separate them and implement and compile them separately.  I also helped move the block, which needed to implement a clock.
