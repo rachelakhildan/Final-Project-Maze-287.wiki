@@ -1,1 +1,16 @@
-  For our design, we decided to take a unique approach towards our object interactions. Since we couldn't figure out how to detect different colors and get inputs from the VGA after about a week of researching and trying we thought we'd use our background in OOP. So, we set up a layer underneath the VGA that held what pixels were impassable in a 2D array that could be called at anytime. This 2D array led to longer compile times but was definitely less buggy than the other groups we talked to (Ross's group and Ricky's group). The 2D array is set up such that when it stores a value of 1 at a pixel, i.e. an array element is impassable, the block cannot move. There is a reset switch which, when flipped, sends the box back to original position. When the block reached the target (a yellow space), the screen changes and a win condition figure (smiley face) appears on the screen.
+  For our design we decided to take a unique approach for making our objects interact. Since we couldn't figure out how to detect different colors and get inputs from the VGA after about a week of researching and trying we thought we'd use our background in OOP. So, we set up a layer underneath the VGA that held what pixels were impassable in a 2D array that could be called at anytime. This 2D array led to longer compile times but was definitely less buggy than the other groups we talked to (Ross's group and Ricky's group). The 2D array is set up in the Architecture block such that:
+>  type T_2D is array (250 downto 0, 250 downto 0) of integer; 
+
+>  signal a : T_2D;
+
+ And the values are set along with the pixels being set in the **draw** process in the *a* array
+> if ((hPos >= 9 and hPos <= 13) AND (vPos >= 9 and vPos <= 221)) then  
+
+> 			  for X in 9 to 13 loop
+> 				for Y in 9 to 221 loop
+> 					a(X,Y) <= 1;
+> 				end loop;
+> 				end loop;
+> 			       RGB <= "010";
+
+  These values from the *a* array are used to check to see if the red block is in contact with any of the boundries
