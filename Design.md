@@ -4,7 +4,7 @@
 >  signal a : T_2D;
 
  And the values are set along with the pixels being set in the **draw** process in the *a* array
-> if ((hPos >= 9 and hPos <= 13) AND (vPos >= 9 and vPos <= 221)) then  
+> if (( hPos >= 9 and hPos <= 13) AND ( vPos >= 9 and vPos <= 221)) then  
 
 > 			  for X in 9 to 13 loop
 > 				for Y in 9 to 221 loop
@@ -13,4 +13,9 @@
 > 				end loop;
 > 			       RGB <= "010";
 
-  These values from the *a* array are used to check to see if the red block is in contact with any of the boundries
+  These values from the *a* array are used to check to see if the red block is in contact with any of the boundaries, the code for that is found in our **moveBlock** process and looks like:
+> if (( KEYS = '1') and (not( a(x1,y2) = 1)) and (not( a(x2,y2) = 1))) then
+
+> 				y1 <= y1 + 1;
+> 				y2 <= y2 + 1;	
+
