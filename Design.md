@@ -51,3 +51,5 @@ And finally, you'll need a clock to run everything so that everything refreshes 
 > 		     end if;
 > 	     end if;
 >      end process Prescaler;
+
+Our top level block diagrams are found in our files section
