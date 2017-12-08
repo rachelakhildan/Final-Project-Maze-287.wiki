@@ -1,3 +1,6 @@
+Everything is code that we wrote ourselves except for code written below:
+
+
 
 
 Merits:
